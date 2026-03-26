@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina - Digital Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-surface-variant": "#5b5b5b",
+                "surface-container-highest": "#dddddd",
+                "on-tertiary-container": "#321786",
+                "on-tertiary": "#f6f0ff",
+                "surface-dim": "#d4d4d4",
+                "on-background": "#2f2f2f",
+                "on-surface": "#2f2f2f",
+                "surface-container-high": "#e2e2e2",
+                "on-primary-fixed-variant": "#5e0025",
+                "tertiary-dim": "#523da6",
+                "tertiary": "#5e4ab3",
+                "on-tertiary-fixed-variant": "#3b238f",
+                "inverse-primary": "#ff4c83",
+                "primary-container": "#ff7196",
+                "on-primary-container": "#4d001d",
+                "surface-container-lowest": "#ffffff",
+                "inverse-on-surface": "#9d9d9d",
+                "surface-tint": "#b6004f",
+                "surface-container": "#e8e8e8",
+                "secondary-fixed-dim": "#ffb37c",
+                "on-error-container": "#570008",
+                "error-container": "#fb5151",
+                "tertiary-container": "#b4a4ff",
+                "primary-fixed": "#ff7196",
+                "tertiary-fixed": "#b4a4ff",
+                "on-primary": "#ffeff0",
+                "error": "#b31b25",
+                "surface-variant": "#dddddd",
+                "secondary-dim": "#7e3e00",
+                "primary-fixed-dim": "#ff5486",
+                "on-secondary": "#fff0e8",
+                "secondary-fixed": "#ffc69f",
+                "on-primary-fixed": "#000000",
+                "primary": "#b6004f",
+                "outline-variant": "#adadad",
+                "on-secondary-fixed": "#552800",
+                "surface-container-low": "#f1f1f1",
+                "secondary": "#904800",
+                "on-tertiary-fixed": "#180058",
+                "error-dim": "#9f0519",
+                "background": "#f6f6f6",
+                "secondary-container": "#ffc69f",
+                "on-error": "#ffefee",
+                "surface": "#f6f6f6",
+                "surface-bright": "#f6f6f6",
+                "on-secondary-fixed-variant": "#7f3f00",
+                "outline": "#777777",
+                "tertiary-fixed-dim": "#a794ff",
+                "inverse-surface": "#0e0e0e",
+                "on-secondary-container": "#713800",
+                "primary-dim": "#a00045"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full flex justify-between items-center px-6 h-16 bg-[#ffffff]/80 backdrop-blur-xl z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#b6004f] hover:opacity-70 transition-opacity active:scale-95 transition-transform duration-200 cursor-pointer" data-icon="camera_alt">camera_alt</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-extrabold text-2xl bg-gradient-to-r from-[#b6004f] to-[#904800] bg-clip-text text-transparent">Lumina</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#b6004f] hover:opacity-70 transition-opacity active:scale-95 transition-transform duration-200 cursor-pointer" data-icon="send">send</span>
+</div>
+</header>
+<!-- Content Canvas -->
+<main class="pt-20 pb-24 max-w-2xl mx-auto px-4 sm:px-0">
+<!-- Stories Section -->
+<section class="mb-10 overflow-x-auto no-scrollbar flex items-center gap-5 pl-2">
+<!-- Own Story -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="relative w-20 h-20 rounded-full bg-surface-container p-[3px]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface">
+<img class="w-full h-full object-cover" data-alt="User profile picture looking forward" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh59QK26KvOE_eb_wdafl5UjCnVXRKdHf1YTnMEPK6lX_kGTRLVOgeG-xO9ZglHibzqT6zHxQ9CMJfXX2oYBmHhdDrkdEH1tCaYGVR1c9Lh5SJUco1V3kPc38g4SadUFWJsllcGDJjw0ZutI8BHWyaDVReWmBqWZBbMuEk7ng5odLIIxlw3LpiC_Gn6TAea76g0RPK3Eef_lMROC8Q5gc5vqcj52LExvahHkC9pCawQ_7kp6dkleHu8Z3skxWIK145qN0R-sWdzmE"/>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</div>
+</div>
+<span class="text-[11px] font-medium font-label tracking-tight text-on-surface-variant">Your Story</span>
+</div>
+<!-- Active Stories -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-20 h-20 rounded-full bg-gradient-to-tr from-[#b6004f] to-[#904800] p-[3px]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface">
+<img class="w-full h-full object-cover" data-alt="Male portrait with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGliAWT5RKBjMRITDkcRso_0yiyuQr9rb0GTeF4aDtsPAPydftFIlkhdbqDQt_tbr-oJe0-DGoJNv4Z8MFd9_VpK-9jZ0etcCHBEOrTQFdt-YR99ZtKmYSIZgiT9vEz2RQ471yQeNhyDnK11tQWe41Rf7NLATpMEgWzjOuuc770OWpj3TPm4Awb5Jt-CNofTX6NsK2HOo050gUy165KbOU4iMXTQscNS2oLvgcaIAXYrWIik_NaEz3wO_w3rhkB52ZIm_ycH-ZHiY"/>
+</div>
+</div>
+<span class="text-[11px] font-medium font-label tracking-tight text-on-surface">julian.v</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-20 h-20 rounded-full bg-gradient-to-tr from-[#b6004f] to-[#904800] p-[3px]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface">
+<img class="w-full h-full object-cover" data-alt="Smiling woman with clear skin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAElNDssGPGRJXfcH_B9Av2wDwpN_BV0MsILSPVZ6Yp7AU0FN4B1Mt3GLNJpe_9XkTKYAQd8QTNWDNBRj_Cq8zIYKmAud3_MPIIEl8D7a8_qoUACwAcXOJNj6uVLCSHo7HyLLEn8bVC-efe2LrZ4HMDuPTei7Swj-eZhUkMIVokkfLqAu6XKFafhgCHDFsDQaDoApD34yDQLrKUJY2pr4SKWrF2XzphxxanENhCZ6YxhOy_720Or8v8XBpvpuQJC9ASmfN5ylWF2dM"/>
+</div>
+</div>
+<span class="text-[11px] font-medium font-label tracking-tight text-on-surface">elara_studio</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-20 h-20 rounded-full bg-gradient-to-tr from-[#b6004f] to-[#904800] p-[3px]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of a man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0_roIculBjxCChAqNS4T1Fr_k28npKhm14XsHqCMoJjn5hBztuqKY7kglv2VvNgcXRynogzg0dBrE869WjYIwfSo2zVR3KuZ0S1oO6y0LQcxjwTQ0jopeYWpKrgFmUkmlB86ESd1Awg_hnhqPjE59u4mqOg5r3ZnaKDKs5eerXv4H0NaWZGlocRq9rDBdj2uWUr3W1jGf0iVNyS-DpRb2CPG2vL0F8zMi1pdgkiCijplDjTyJHs6BTCShxCmUPQlPw_-FSKQyPr8"/>
+</div>
+</div>
+<span class="text-[11px] font-medium font-label tracking-tight text-on-surface">marco_raw</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-20 h-20 rounded-full bg-gradient-to-tr from-[#b6004f] to-[#904800] p-[3px]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface">
+<img class="w-full h-full object-cover" data-alt="Fashion portrait of a woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt2KZpryFpcA78A5PGWh_aT-1FYa7fALJVVbtQ0J4AW6cHi44sE1YH0hC4gKT4Fdr6AkOag_YGfpFyYz2UFe-TUPlNa0x1c5zxU_L7dHwvWvzIMkTWvKMKy5_2s3-6HetqTtz_Y_3l3BIUuWDcnRKNY4M6WJWjc27R-eo9mCWWayoPkZogNVEdBi6BG9s7fIJjWLzOxUsweDrFqSNvrkAZgEw2hRafmEYyj2Amc-FU8idRYPpJ2vQUFnHFfF9-rzZXMS48b-bnIKQ"/>
+</div>
+</div>
+<span class="text-[11px] font-medium font-label tracking-tight text-on-surface">the_curator</span>
+</div>
+</section>
+<!-- Feed Section -->
+<div id="feed-container" class="space-y-16">
+<!-- Post Item 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden">
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="User avatar small thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcSa28apSyAJIV6XXhl_MALgL4AdtbmOxvP_Tj7rt9MpQCIG0KZi3pXVHvjSi8kIDc1DB_7ji-ABD3R5xcTt8eFBx2aLjjVrty8aP3gI62SbhUzgHqVSwv-8tpvd7FRNfoXC_5Bpn2ztaluxApXtvVwB_35tn27uC60ZphwXyUeavq-Ok-5-d7JBEdEtzVD8LFsIom35J1CEoDYN-VXNEwu7rVNoN4FfSTaotftlikbftiiPssekkIlXLSJ94V1cy9NOuIN1AFFeQ"/>
+</div>
+<div>
+<p class="font-headline font-bold text-sm text-on-surface tracking-tight">julian.v</p>
+<p class="text-[10px] text-on-surface-variant font-label tracking-widest uppercase">Paris, France</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_horiz">more_horiz</span>
+</div>
+<div class="bg-surface-container overflow-hidden rounded-xl mx-auto w-[calc(100%-2rem)] min-h-[200px] flex items-center justify-center">
+<img class="w-full h-auto block object-cover" data-alt="Aesthetic street view in Paris architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfDgEaGGhAnvTepazd3BpAoK3an6nDBTGeDx7KsNijHl-d5G7-5TCRiHFd9WecuAMt7jbB6DPhNmAVmVEnTkPDngjzoDGEjTXh-vXrdbpSmL1BLQ4l83zxbJXcc3XFhhQy7dltoWUHc7noPW1rM5G8gSvFFYs2huaMWtFqsP_Kgy3mrjZX9G0hc2GKyKei1U186KorB82aA9FcphQkzWmHy1fWulkTMcY6HBmhgmVasQXgj4QX8WSnWrB0mLRBY0iJy0WfCnRSbz0"/>
+</div>
+<div class="px-6 py-5">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-2xl text-primary" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="chat_bubble">chat_bubble</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="send">send</span>
+</div>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="bookmark">bookmark</span>
+</div>
+<div class="space-y-1">
+<p class="text-sm font-bold text-on-surface">1,248 likes</p>
+<p class="text-sm text-on-surface leading-relaxed">
+<span class="font-bold mr-1">julian.v</span>
+                            Golden hours in the city of light. Nothing compares to these mornings. ✨
+                        </p>
+<p class="text-xs text-on-surface-variant mt-2 font-label">View all 12 comments</p>
+<p class="text-[10px] text-outline uppercase tracking-widest mt-1">2 hours ago</p>
+</div>
+</div>
+</article>
+<!-- Post Item 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden">
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Elara profile image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlSdLXUTm5Ix9zuJ-1EqBLYjHzfL_GntBBWN9B-6HWl_1WjcENahdKsVUNuWmOvfFlP4pAchBpszZfguWxLnPvv_yQkhaMg3-pj-q3htPs1FCKckqLcTrEeSqHbqF7A8s9Sfujo-umDYWuQ8yaxE1OtClX-J5Xq00x4AoP6Rm-iylAzKmnh_ptPbwL80CkFYO3B9IPElM5USlR6LtCY0FJpjdMNfrRj8ifRgNHHw4rIr8V5XcgaFQqddQwHrMIabCjFQFbYjOWd5M"/>
+</div>
+<div>
+<p class="font-headline font-bold text-sm text-on-surface tracking-tight">elara_studio</p>
+<p class="text-[10px] text-on-surface-variant font-label tracking-widest uppercase">The Minimalist Lab</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_horiz">more_horiz</span>
+</div>
+<div class="bg-surface-container overflow-hidden rounded-xl mx-auto w-[calc(100%-2rem)] min-h-[200px] flex items-center justify-center">
+<img class="w-full h-auto block object-cover" data-alt="Minimalist modern interior design room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn5HlN4isWbVUdhL5ogZcYCQ7nuPSGiAHzD3y3A0-PbrBy9Ykjz6sJSnvf5nukvHjNATK8Uw-Uu01ckwZmjNMhOMsranXnbQzwmTYFne8z2VT1IVDQS9bnRnrodtyGUmGOIlhT92G-ZiQQv1psiXaJoDPlK6HaIQH7dOL04RcZrVablcRHjZlnowA47e27Jmd_QQWrHkBVkDgpCfC5ezXfJc_iGNsl2p5kmzHIcrUVD_2r3wTXzko6u-2dEm0dnnvmDXAMERVHyxE"/>
+</div>
+<div class="px-6 py-5">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="favorite">favorite</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="chat_bubble">chat_bubble</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="send">send</span>
+</div>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="bookmark">bookmark</span>
+</div>
+<div class="space-y-1">
+<p class="text-sm font-bold text-on-surface">856 likes</p>
+<p class="text-sm text-on-surface leading-relaxed">
+<span class="font-bold mr-1">elara_studio</span>
+                            Space, light, and silence. Designing for the modern curator.
+                        </p>
+<p class="text-xs text-on-surface-variant mt-2 font-label">View all 4 comments</p>
+<p class="text-[10px] text-outline uppercase tracking-widest mt-1">5 hours ago</p>
+</div>
+</div>
+</article>
+<!-- Post Item 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden">
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Fashion user profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsLLfpX5TSKI6jE75inQvzjJtbWT9bcIyZg_2LjNjnuh9-58M_7qysjQQbkLRRJw6mUqC19D1Brikb_B6vzmRe2nL-PJcIuDGUgH3cIC-1pSLenzRNGyYVMdsQFDFgxRZkGm0srcEXFIYL56m59Y3YJnZYyGGOFn7u4UVA1Mm6Bp0GCkBDvJn1dQV8hgAxVrsy33MeizpyFLn0BOFQ34AT7fgKdv9H39h9QXCuUJ7L1i39blVmVJfo8as8ZX-xqwcRh1KZRkzFgME"/>
+</div>
+<div>
+<p class="font-headline font-bold text-sm text-on-surface tracking-tight">the_curator</p>
+<p class="text-[10px] text-on-surface-variant font-label tracking-widest uppercase">Digital Archive</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_horiz">more_horiz</span>
+</div>
+<div class="bg-surface-container overflow-hidden rounded-xl mx-auto w-[calc(100%-2rem)] min-h-[200px] flex items-center justify-center">
+<img class="w-full h-auto block object-cover" data-alt="High fashion photography editorial look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT5p-BTBG4YD_TQ_p-Au0Yyst4LBO63rns91QGqFRWEk87xjJ4W_hr5Z-833866gbFCYmIfrR8BeYb4kWXkzxFZbiXMdxo2Qe1NZJ8_I-4LIIGaIFBkwDqGplu8GyrJ0RKeuIuSZmJU2FrWn2H9EYNzrgCYOiiFSJ0aSNfLrqMRuC2Jspp9-ofRqQTsgSyTnEPsq0zSvE3rBwaASd5krs84Vr6MNYOWloC7mwAowUXATTQe8Gjitti-NyozJbls9DRE5TGpMns3CY"/>
+</div>
+<div class="px-6 py-5">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="favorite">favorite</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="chat_bubble">chat_bubble</span>
+<span class="material-symbols-outlined text-2xl text-on-surface" data-icon="send">send</span>
+</div>
+<span class="material-symbols-outlined text-2xl text-primary" data-icon="bookmark" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<div class="space-y-1">
+<p class="text-sm font-bold text-on-surface">3,120 likes</p>
+<p class="text-sm text-on-surface leading-relaxed">
+<span class="font-bold mr-1">the_curator</span>
+                            Volume 01: The Aesthetic of Form. Explore our new digital gallery.
+                        </p>
+<p class="text-xs text-on-surface-variant mt-2 font-label">View all 89 comments</p>
+<p class="text-[10px] text-outline uppercase tracking-widest mt-1">Yesterday</p>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 bg-[#ffffff]/90 backdrop-blur-2xl rounded-t-[1.5rem] shadow-[0_-8px_32px_rgba(91,91,91,0.15)]">
+<!-- Home Tab (Active) -->
+<button class="relative flex items-center justify-center text-[#b6004f] after:content-[''] after:absolute after:-bottom-2 after:w-1 after:h-1 after:bg-[#b6004f] after:rounded-full hover:scale-110 transition-transform tap-highlight-transparent active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+</button>
+<!-- Search Tab -->
+<button class="flex items-center justify-center text-[#5b5b5b] hover:scale-110 transition-transform tap-highlight-transparent active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="search">search</span>
+</button>
+<!-- Add Box Tab -->
+<input accept="image/*" class="hidden" id="post-file-input" type="file"/>
+<button id="add-post-btn" class="flex items-center justify-center text-[#5b5b5b] hover:scale-110 transition-transform tap-highlight-transparent active:scale-90 transition-all">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="add_box">add_box</span>
+</button>
+<!-- Favorite Tab -->
+<button class="flex items-center justify-center text-[#5b5b5b] hover:scale-110 transition-transform tap-highlight-transparent active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="favorite">favorite</span>
+</button>
+<!-- Person Tab -->
+<button class="flex items-center justify-center text-[#5b5b5b] hover:scale-110 transition-transform tap-highlight-transparent active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+</button>
+</nav>
+<script>
+    const addPostBtn = document.getElementById('add-post-btn');
+    const postFileInput = document.getElementById('post-file-input');
+    const feedContainer = document.getElementById('feed-container');
+
+    addPostBtn.addEventListener('click', () => {
+        postFileInput.click();
+    });
+
+    postFileInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = (event) => {
+                const imageUrl = event.target.result;
+                addNewPost(imageUrl);
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+    function addNewPost(imageUrl) {
+        const postHtml = `
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
+                <div class="flex items-center justify-between px-6 py-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+                            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh59QK26KvOE_eb_wdafl5UjCnVXRKdHf1YTnMEPK6lX_kGTRLVOgeG-xO9ZglHibzqT6zHxQ9CMJfXX2oYBmHhdDrkdEH1tCaYGVR1c9Lh5SJUco1V3kPc38g4SadUFWJsllcGDJjw0ZutI8BHWyaDVReWmBqWZBbMuEk7ng5odLIIxlw3LpiC_Gn6TAea76g0RPK3Eef_lMROC8Q5gc5vqcj52LExvahHkC9pCawQ_7kp6dkleHu8Z3skxWIK145qN0R-sWdzmE" alt="Your Profile">
+                        </div>
+                        <div>
+                            <p class="font-headline font-bold text-sm text-on-surface tracking-tight">you</p>
+                            <p class="text-[10px] text-on-surface-variant font-label tracking-widest uppercase">Just Now</p>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="more_horiz">more_horiz</span>
+                </div>
+                <div class="bg-surface-container overflow-hidden rounded-xl mx-auto w-[calc(100%-2rem)] min-h-[200px] flex items-center justify-center">
+                    <img class="w-full h-auto block object-cover" src="${imageUrl}" alt="New Post Image">
+                </div>
+                <div class="px-6 py-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-5">
+                            <span class="material-symbols-outlined text-2xl text-on-surface hover:text-primary transition-colors cursor-pointer" data-icon="favorite">favorite</span>
+                            <span class="material-symbols-outlined text-2xl text-on-surface cursor-pointer" data-icon="chat_bubble">chat_bubble</span>
+                            <span class="material-symbols-outlined text-2xl text-on-surface cursor-pointer" data-icon="send">send</span>
+                        </div>
+                        <span class="material-symbols-outlined text-2xl text-on-surface cursor-pointer" data-icon="bookmark">bookmark</span>
+                    </div>
+                    <div class="space-y-1">
+                        <p class="text-sm font-bold text-on-surface">0 likes</p>
+                        <p class="text-sm text-on-surface leading-relaxed">
+                            <span class="font-bold mr-1">you</span>
+                            New post from my computer! 🚀
+                        </p>
+                        <p class="text-[10px] text-outline uppercase tracking-widest mt-1">Just Now</p>
+                    </div>
+                </div>
+            </article>
+        `;
+        
+        // Create a temporary container to parse the HTML string
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = postHtml.trim();
+        const newPostElement = tempDiv.firstChild;
+        
+        // Insert at the beginning of the feed
+        feedContainer.insertBefore(newPostElement, feedContainer.firstChild);
+        
+        // Scroll to top to see the new post
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        
+        // Reset file input for next use
+        postFileInput.value = '';
+    }
+</script>
+</body></html>
